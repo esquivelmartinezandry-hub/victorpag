@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CETis 47 — Plantel Gómez Palacio</title>
+  <style>
+    :root{
+      --azul:#0b4f8a; 
+      --gris:#f4f6f8;
+      --negro:#0b0b0b;
+      --blanco:#ffffff;
+      --accent:#1e90ff;
+      --card-shadow: 0 6px 18px rgba(11,79,138,0.12);
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--gris),#ffffff);color:var(--negro);}
+    header{background:var(--azul);color:var(--blanco);padding:18px 20px;position:sticky;top:0;z-index:50}
+    .container{max-width:1100px;margin:0 auto;padding:22px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#072b57);display:flex;align-items:center;justify-content:center;color:var(--blanco);font-weight:700}
+    nav{margin-top:8px}
+    nav ul{list-style:none;padding:0;margin:0;display:flex;gap:12px;flex-wrap:wrap}
+    nav a{color:var(--blanco);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+    nav a:hover{background:rgba(255,255,255,0.08)}
+    main{padding:32px 0}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:center}
+    .card{background:var(--blanco);border-radius:12px;padding:18px;box-shadow:var(--card-shadow)}
+    h1{margin:0 0 6px;font-size:26px}
+    p.lead{margin:0;color:#12345a}
+    .specialties ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0;padding:0}
+    .specialties li{list-style:none;background:linear-gradient(180deg,#f8fbff,var(--gris));padding:12px;border-radius:8px;border-left:4px solid var(--azul)}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    footer{padding:20px 0;margin-top:28px;text-align:center;color:#444}
+    /* responsive */
+    @media(max-width:840px){
+      .hero{grid-template-columns:1fr}
+      nav ul{justify-content:center}
+    }
+    /* accordions */
+    .accordion{border-radius:8px;overflow:hidden}
+    .accordion button{width:100%;text-align:left;padding:12px 14px;border:0;background:linear-gradient(90deg,var(--azul),#0d67a2);color:var(--blanco);cursor:pointer;font-weight:700}
+    .accordion .panel{display:none;padding:14px;border-top:1px solid rgba(0,0,0,0.06);background:var(--blanco);color:var(--negro)}
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    .map-wrap{height:300px;border-radius:10px;overflow:hidden}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--azul);color:var(--blanco);text-decoration:none;font-weight:700}
+    .small{font-size:13px;color:#2b5d83}
+    .tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{background:#e9f3ff;padding:6px 10px;border-radius:999px;font-weight:600;color:var(--azul)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">CETIS47</div>
+        <div>
+          <div style="font-weight:800">CETis No. 47</div>
+          <div style="font-size:13px;opacity:0.9">José María Morelos y Pavón — Gómez Palacio, Durango</div>
+        </div>
+      </div>
+      <nav aria-label="Menú principal" style="margin-top:14px">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#talleres">Talleres</a></li>
+          <li><a href="#historia">Historia</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#mapa">Ubicación</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="inicio" class="hero">
+      <div class="card">
+        <h1>Bienvenidos al CETis 47 — Plantel Gómez Palacio</h1>
+        <p class="lead">Formamos profesionistas técnicos con valores, listos para integrarse al sector productivo. Ofrecemos bachillerato tecnológico con especialidades orientadas a la industria y los servicios.</p>
+
+        <div style="margin-top:16px" class="tags">
+          <span class="tag">Modalidad: Escolarizada</span>
+          <span class="tag">Turnos: Matutino / Vespertino</span>
+        </div>
+
+        <div style="margin-top:18px" class="grid-3">
+          <div class="card small">
+            <strong>Misión</strong>
+            <p class="small">Brindar educación tecnológica de calidad, con enfoque práctico y vinculación empresarial.</p>
+          </div>
+          <div class="card small">
+            <strong>Visión</strong>
+            <p class="small">Ser referente regional en formación técnica y desarrollo de competencias laborales.</p>
+          </div>
+          <div class="card small">
+            <strong>Contacto rápido</strong>
+            <p class="small">Tel: <a href="tel:+528717190866">871 719 0866</a> • Tel: <a href="tel:+528717190867">871 719 0867</a></p>
+          </div>
+        </div>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>Información de contacto</h3>
+          <div class="contact-list small">
+            <div><strong>Dirección:</strong><br>Calzada Lázaro Cárdenas S/N, Col. Sacramento, Gómez Palacio, Durango.</div>
+            <div><strong>Teléfonos:</strong><br>871 719 0866 • 871 719 0867</div>
+            <div><strong>Correo:</strong><br>plantelcetis_47@hotmail.com</div>
+            <div><a class="btn" href="#contacto">Enviar mensaje</a></div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px" class="card small">
+          <strong>Enlaces útiles</strong>
+          <ul style="margin:10px 0 0;padding-left:18px;color:#234a6f">
+            <li><a href="https://www.gob.mx/becasbenitojuarez" target="_blank">Becas Benito Juárez</a></li>
+            <li><a href="https://www.gob.mx/sep" target="_blank">Secretaría de Educación Pública (SEP)</a></li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section id="especialidades" style="margin-top:28px">
+      <div class="card">
+        <h2>Especialidades (carreras técnicas)</h2>
+        <p class="small">El plantel ofrece varias opciones técnicas aplicadas a la industria y servicios. Algunas de las especialidades que históricamente han sido ofertadas son:</p>
+        <div class="specialties">
+          <ul>
+            <li>Administración de Recursos Humanos</li>
+            <li>Contabilidad</li>
+            <li>Mantenimiento Industrial</li>
+            <li>Programación / Informática</li>
+            <li>Refrigeración y Aire Acondicionado</li>
+          </ul>
+        </div>
+
+        <p class="small">Si deseas confirmar la oferta actual de especialidades, comunícate al plantel o revisa la convocatoria del ciclo escolar.</p>
+      </div>
+    </section>
+
+    <section id="talleres" style="margin-top:22px">
+      <div class="card">
+        <h2>Talleres y laboratorios</h2>
+        <p class="small">Los talleres son espacios prácticos donde los estudiantes desarrollan habilidades profesionales. Ejemplos de talleres con los que cuenta (o puede contar) el plantel:</p>
+        <div class="grid-3" style="margin-top:12px">
+          <div class="card">
+            <strong>Taller de Refrigeración</strong>
+            <p class="small">Prácticas en sistemas de refrigeración y aire acondicionado.</p>
+          </div>
+          <div class="card">
+            <strong>Taller de Mantenimiento Industrial</strong>
+            <p class="small">Mecánica básica, montaje y mantenimiento preventivo.</p>
+          </div>
+          <div class="card">
+            <strong>Laboratorio de Informática</strong>
+            <p class="small">Programación, redes y software administrativo.</p>
+          </div>
+          <div class="card">
+            <strong>Taller de Electricidad / Electrónica</strong>
+            <p class="small">Circuitos, instrumentación y controles.</p>
+          </div>
+          <div class="card">
+            <strong>Taller de Contabilidad</strong>
+            <p class="small">Prácticas en software contable y finanzas básicas.</p>
+          </div>
+        </div>
+
+        <div style="margin-top:12px" class="small">¿Quieres que incluya horarios de talleres o un formulario para inscribirse? Puedo agregarlo.</div>
+      </div>
+    </section>
+
+    <section id="historia" style="margin-top:22px">
+      <div class="card">
+        <h2>Historia del plantel</h2>
+        <p class="small">El CETis 47 inició actividades a finales del siglo XX como un centro de formación técnica para jóvenes de la región. A lo largo de los años ha impulsado la formación técnica en áreas industriales y de servicios, vinculándose con empresas locales y promoviendo prácticas profesionales para sus estudiantes.</p>
+        <p class="small">Fecha de inicio (registro histórico): 15 de noviembre de 1979 — el plantel ha construido trayectoria educativa y conmemoraciones de su fundación. Para una historia detallada y cronología, se recomienda consultar los archivos institucionales o comunicados oficiales del plantel.</p>
+      </div>
+    </section>
+
+    <section id="contacto" style="margin-top:22px">
+      <div class="card">
+        <h2>Contacto</h2>
+        <div style="display:flex;gap:18px;flex-wrap:wrap">
+          <div style="flex:1;min-width:260px">
+            <form onsubmit="event.preventDefault();alert('Mensaje enviado (simulado). Revisar contacto real en el plantel).');" class="card">
+              <label class="small">Nombre completo</label>
+              <input required style="width:100%;padding:10px;border-radius:8px;border:1px solid #d6e6f4;margin-top:6px;margin-bottom:10px">
+              <label class="small">Correo electrónico</label>
+              <input required type="email" style="width:100%;padding:10px;border-radius:8px;border:1px solid #d6e6f4;margin-top:6px;margin-bottom:10px">
+              <label class="small">Mensaje</label>
+              <textarea required style="width:100%;padding:10px;border-radius:8px;border:1px solid #d6e6f4;margin-top:6px"></textarea>
+              <div style="margin-top:10px"><button class="btn" type="submit">Enviar</button></div>
+            </form>
+          </div>
+
+          <div style="width:320px;min-width:260px">
+            <div class="card small">
+              <strong>Teléfonos</strong>
+              <p class="small">871 719 0866 • 871 719 0867</p>
+              <strong>Correo</strong>
+              <p class="small">plantelcetis_47@hotmail.com</p>
+              <strong>Horario de atención</strong>
+              <p class="small">Lunes a viernes — 7:00 a 18:00 (sujeto a confirmación)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mapa" style="margin-top:22px">
+      <div class="card">
+        <h2>Ubicación en Google Maps</h2>
+        <p class="small">Calzada Lázaro Cárdenas S/N, Col. Sacramento, Gómez Palacio, Durango. (Mapa interactivo embebido)</p>
+        <div class="map-wrap" style="margin-top:10px">
+          
+          <iframe width="100%" height="100%" frameborder="0" style="border:0"
+            src="https://www.google.com/maps?q=Calzada+Lazaro+Cardenas+Sacramento+Gomez+Palacio+Durango&output=embed" allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="small">© CETis 47 — Plantel Gómez Palacio. Datos de contacto referenciados desde páginas públicas del plantel y directorios.</div>
+    </footer>
+  </main>
+
+  <script>
+    
+    document.querySelectorAll('.accordion button').forEach(btn=>{
+      btn.addEventListener('click',()=>{
+        const panel = btn.nextElementSibling;
+        panel.style.display = panel.style.display === 'block'? 'none' : 'block';
+      })
+    });
+  </script>
+</body>
+</html>
